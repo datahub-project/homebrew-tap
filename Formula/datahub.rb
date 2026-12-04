@@ -3,8 +3,8 @@ class Datahub < Formula
 
   desc "CLI for DataHub, the open-source context platform for humans and AI agents"
   homepage "https://docs.datahub.com/"
-  url "https://files.pythonhosted.org/packages/36/28/3c23062e642738ed8eef304b9cfa135fc598459c48488c63e7da4562094a/acryl_datahub-1.9.0.2.tar.gz"
-  sha256 "2bb11f271af5bab5cf4c524a62a1c5962a799fa95d1b44162819c33a66adb462"
+  url "https://files.pythonhosted.org/packages/93/d3/ac41dfb8774ac3107c62c40e50d6293617886b2c8872ec754bc9fa9ff8a3/acryl_datahub-1.9.0.3.tar.gz"
+  sha256 "6aa50091b3e7d19a01d545ff2c1f24c2d25cbbbedfc9d645ee4b501aad96e50a"
   license "Apache-2.0"
   head "https://github.com/datahub-project/datahub.git", branch: "master"
 
@@ -16,10 +16,11 @@ class Datahub < Formula
   end
 
   bottle do
-    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.2"
-    sha256 cellar: :any, arm64_sequoia: "cab77baf0335ed7c2cf6e40af7a486fb32fe3f7a1cadd9b9e8a4470fa24bf33f"
-    sha256 cellar: :any, x86_64_linux:  "3559cd25c359aa00bd1e6f0fbaac960feac7048b76a33b9e5817f99518c80e81"
+    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.3"
+    sha256 cellar: :any, arm64_sequoia: "370770771002cdf791857b3927826264dfca7553468ae984612a6da95b1aeda9"
+    sha256 cellar: :any, x86_64_linux:  "d0cd8c8e547e9fe02dc2804346e9fc7e247b87dc89d99828cb8490d1be6ce945"
   end
+
 
 
 
@@ -203,8 +204,8 @@ class Datahub < Formula
   end
 
   resource "mixpanel" do
-    url "https://files.pythonhosted.org/packages/dd/30/c7c1bbadd3ec813713d872d1d99e2cdd3d0b2269561eb317f215167de8a6/mixpanel-5.5.0.tar.gz"
-    sha256 "e2a17f6f0db4bfc5a61429b1c718ae28ff40cee9e6fb50a0ed1e57614e615e2a"
+    url "https://files.pythonhosted.org/packages/ec/74/568a541c4422201c868cd4b7821e22ce3e7e5ffab20af37459012f610f25/mixpanel-5.6.0.tar.gz"
+    sha256 "a6e4f429b6ef8f8c0a27139b871ba573105367ec9ef5b47c26184c150b912f07"
   end
 
   resource "multidict" do
