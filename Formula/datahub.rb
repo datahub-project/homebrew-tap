@@ -3,8 +3,8 @@ class Datahub < Formula
 
   desc "CLI for DataHub, the open-source context platform for humans and AI agents"
   homepage "https://docs.datahub.com/"
-  url "https://files.pythonhosted.org/packages/93/d3/ac41dfb8774ac3107c62c40e50d6293617886b2c8872ec754bc9fa9ff8a3/acryl_datahub-1.9.0.3.tar.gz"
-  sha256 "6aa50091b3e7d19a01d545ff2c1f24c2d25cbbbedfc9d645ee4b501aad96e50a"
+  url "https://files.pythonhosted.org/packages/ab/90/17961947281a111d48a6c7e29d5087faed2686b155723d3dbf6b0bf4e004/acryl_datahub-1.9.0.4.tar.gz"
+  sha256 "e6ae24e988215410aa946e1f672785052f97873d973c1e83bba8c225b350eb0b"
   license "Apache-2.0"
   head "https://github.com/datahub-project/datahub.git", branch: "master"
 
@@ -16,10 +16,11 @@ class Datahub < Formula
   end
 
   bottle do
-    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.3"
-    sha256 cellar: :any, arm64_sequoia: "370770771002cdf791857b3927826264dfca7553468ae984612a6da95b1aeda9"
-    sha256 cellar: :any, x86_64_linux:  "d0cd8c8e547e9fe02dc2804346e9fc7e247b87dc89d99828cb8490d1be6ce945"
+    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.4"
+    sha256 cellar: :any, arm64_sequoia: "4c78baad4150e7a37475a0e260e13b464ac89ae70113e74e951104851cae2b20"
+    sha256 cellar: :any, x86_64_linux:  "9955082bbcf6ede1d03f03809bce696ccb2b3907b0031c5a0ea3022cde989f59"
   end
+
 
 
 
@@ -124,8 +125,8 @@ class Datahub < Formula
   end
 
   resource "cramjam" do
-    url "https://files.pythonhosted.org/packages/21/78/bfb048f7fcf70192081ad834e7bbde59af716bbdd4d2410ffd39357db068/cramjam-2.14.0.tar.gz"
-    sha256 "050095380dc01a7f3dc2b8bcd9de2cbf4a208a8aab32301c760ea3c280d641bd"
+    url "https://files.pythonhosted.org/packages/29/91/0544408b29578ca43ade3704856a753f5de2a13eff5d966bfcea0ca8ecf0/cramjam-2.15.0.tar.gz"
+    sha256 "75bcb85550199b3cb8bf514aa3cf2bea846da0ffd55a1eec3db5d278d8578098"
   end
 
   resource "deprecated" do
@@ -164,13 +165,13 @@ class Datahub < Formula
   end
 
   resource "humanfriendly" do
-    url "https://files.pythonhosted.org/packages/cc/3f/2c29224acb2e2df4d2046e4c73ee2662023c58ff5b113c4c1adac0886c43/humanfriendly-10.0.tar.gz"
-    sha256 "6b0b831ce8f15f7300721aa49829fc4e83921a9a301cc7f606be6686a2288ddc"
+    url "https://files.pythonhosted.org/packages/af/9c/22d36cbbf9eeccdd158cffb58e8f2468471fa3e5cf04167d87665481bc92/humanfriendly-10.1.tar.gz"
+    sha256 "d3bb27038cff25c78e64cf09b3cd55bc7016f30f8e255d11022cc5883af17784"
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/f5/08/8eea9d4b8302028f3abb2c0813953f7aec26d33b7a8960ed760e65ff29fa/idna-3.20.tar.gz"
-    sha256 "a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"
+    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
+    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
   end
 
   resource "ijson" do
@@ -259,8 +260,8 @@ class Datahub < Formula
   end
 
   resource "python-utils" do
-    url "https://files.pythonhosted.org/packages/f6/bf/e4cc07248ca65fe5065a9712efeace1eba6b0c77c72fc24cbfc8a79ddd80/python_utils-4.2.2.tar.gz"
-    sha256 "6c51c46e600c67ad5f16c4205ba875ced4372e560561c5aa3cf52ff1d4657471"
+    url "https://files.pythonhosted.org/packages/43/6a/03b5f84bdd43127e03156c3c3938915e25730df83bb77ed75f594c4df1c5/python_utils-5.0.0.tar.gz"
+    sha256 "0f1df037abb0683609242c621e9d9fcfe9dd65d96f52e4c2db473c90788a44cb"
   end
 
   resource "pyyaml" do
