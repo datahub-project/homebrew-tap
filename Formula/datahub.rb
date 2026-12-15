@@ -3,8 +3,8 @@ class Datahub < Formula
 
   desc "CLI for DataHub, the open-source context platform for humans and AI agents"
   homepage "https://docs.datahub.com/"
-  url "https://files.pythonhosted.org/packages/ab/90/17961947281a111d48a6c7e29d5087faed2686b155723d3dbf6b0bf4e004/acryl_datahub-1.9.0.4.tar.gz"
-  sha256 "e6ae24e988215410aa946e1f672785052f97873d973c1e83bba8c225b350eb0b"
+  url "https://files.pythonhosted.org/packages/83/14/ab8f2f0d57e6e927a488a5fbcf9b592855a8caa75e6b054325f98b13921c/acryl_datahub-1.9.0.5.tar.gz"
+  sha256 "ed00a47e64cb6d3e23faefc914434594e06be4b1c5e85bc498dd6a423db0b318"
   license "Apache-2.0"
   head "https://github.com/datahub-project/datahub.git", branch: "master"
 
@@ -16,10 +16,11 @@ class Datahub < Formula
   end
 
   bottle do
-    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.4"
-    sha256 cellar: :any, arm64_sequoia: "4c78baad4150e7a37475a0e260e13b464ac89ae70113e74e951104851cae2b20"
-    sha256 cellar: :any, x86_64_linux:  "9955082bbcf6ede1d03f03809bce696ccb2b3907b0031c5a0ea3022cde989f59"
+    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.5"
+    sha256 cellar: :any, arm64_sequoia: "14a7bc359fe00cdff576e0a7f9f9152aa6ca3d90b7e4b9ff3aa6de708c40e3d1"
+    sha256 cellar: :any, x86_64_linux:  "4f7ec45d10c9b1514cdc6e9798cc19b2b3acf10e8bc7d5f5184a7ce3c4bb14e0"
   end
+
 
 
 
@@ -170,8 +171,8 @@ class Datahub < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "ijson" do
@@ -295,8 +296,8 @@ class Datahub < Formula
   end
 
   resource "sentry-sdk" do
-    url "https://files.pythonhosted.org/packages/22/68/d1e94ac6c96d47d7870510d1b46364cd1e9f106d22731c7064921d054460/sentry_sdk-2.77.0.tar.gz"
-    sha256 "23ae3aa73b440ad45f335a7e10218df73dce1a951d6e2743da7a03ad1f173870"
+    url "https://files.pythonhosted.org/packages/e7/e1/9c0a6e8450d3ecd14f20685d777bef7b6b4a749b0b5bdfaa2320b03fb16e/sentry_sdk-2.78.0.tar.gz"
+    sha256 "225c677475350236a42a8ba4207b9635728ced91030fb3becfdc111dfbd1db97"
   end
 
   resource "six" do
