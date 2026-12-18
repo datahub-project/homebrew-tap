@@ -3,8 +3,8 @@ class Datahub < Formula
 
   desc "CLI for DataHub, the open-source context platform for humans and AI agents"
   homepage "https://docs.datahub.com/"
-  url "https://files.pythonhosted.org/packages/83/14/ab8f2f0d57e6e927a488a5fbcf9b592855a8caa75e6b054325f98b13921c/acryl_datahub-1.9.0.5.tar.gz"
-  sha256 "ed00a47e64cb6d3e23faefc914434594e06be4b1c5e85bc498dd6a423db0b318"
+  url "https://files.pythonhosted.org/packages/0f/8e/508316c001e0bb13989d38c12ecf570afb165d62bd781df33fea0baeb373/acryl_datahub-1.9.0.6.tar.gz"
+  sha256 "004e073859cd4176055e71a22b73217ab25b01ddc6896495a271d3275b3e1b59"
   license "Apache-2.0"
   head "https://github.com/datahub-project/datahub.git", branch: "master"
 
@@ -16,10 +16,11 @@ class Datahub < Formula
   end
 
   bottle do
-    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.5"
-    sha256 cellar: :any, arm64_sequoia: "14a7bc359fe00cdff576e0a7f9f9152aa6ca3d90b7e4b9ff3aa6de708c40e3d1"
-    sha256 cellar: :any, x86_64_linux:  "4f7ec45d10c9b1514cdc6e9798cc19b2b3acf10e8bc7d5f5184a7ce3c4bb14e0"
+    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.6"
+    sha256 cellar: :any, arm64_sequoia: "9f50fbba4b41fad3d19bb3919a4eb9085f908efff1b5a288d774e5d68dbf4115"
+    sha256 cellar: :any, x86_64_linux:  "5c45f3729450387a3ffbe0d2751c7da9d23c1534185d7d0b1f3f6b69a5e21547"
   end
+
 
 
 
@@ -76,8 +77,8 @@ class Datahub < Formula
   end
 
   resource "asgiref" do
-    url "https://files.pythonhosted.org/packages/6b/90/f5fce14e95fccf53b58e8e2c47cd84d40d105d64073ae1ac75166db150e0/asgiref-3.13.0.tar.gz"
-    sha256 "034cc8cbf72d00553b4be256703ac545120b4e50af13b49dec99da899aeeecb4"
+    url "https://files.pythonhosted.org/packages/e0/6c/cb87463087e9cc840499d7ade44a0be35970ee6af4f2ec28d4237d5174e3/asgiref-3.14.0.tar.gz"
+    sha256 "3304fce373d20fcfe5aa986f489e93981e8ef83a002c6fa2525d7a549048f928"
   end
 
   resource "attrs" do
@@ -211,8 +212,8 @@ class Datahub < Formula
   end
 
   resource "multidict" do
-    url "https://files.pythonhosted.org/packages/7b/6b/29ef8e752f5854dcc267ded0652c475bec99b86f255957a0d4fcad657b18/multidict-7.2.1.tar.gz"
-    sha256 "e8af3e6f1bdbc31fd762b094133b478b89988eaebc63cbe82b1d9e3bbd15cede"
+    url "https://files.pythonhosted.org/packages/92/4d/3739e382b5af9b00f9a28e139931dcdb435e846627799766888ade5ffffa/multidict-7.3.0.tar.gz"
+    sha256 "585b872616cf8b13fb406ade703174f8adc7787e947e2819ce7558cb6e56ae1c"
   end
 
   resource "mypy-extensions" do
@@ -266,8 +267,8 @@ class Datahub < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "referencing" do
@@ -331,8 +332,8 @@ class Datahub < Formula
   end
 
   resource "urllib3" do
-    url "https://files.pythonhosted.org/packages/e3/05/b17359e1cefb4f909b5e40b1b90a496d987258916dbbf88e842c729f510e/urllib3-2.8.0.tar.gz"
-    sha256 "63bf2ead4c879426ebf22ef2a781eeb4aa3b4ae798a0435506f8687fd5bb9b63"
+    url "https://files.pythonhosted.org/packages/d4/a4/bbf89623456fed491a6620fb1983795ae40d3bdd29baa3816895f4047240/urllib3-2.8.1.tar.gz"
+    sha256 "e7d3300530d62cdca7358781619e2d9ec169098e948ec0a2c5bef45b652f6b95"
   end
 
   resource "wrapt" do
