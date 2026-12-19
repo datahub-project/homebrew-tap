@@ -3,8 +3,8 @@ class Datahub < Formula
 
   desc "CLI for DataHub, the open-source context platform for humans and AI agents"
   homepage "https://docs.datahub.com/"
-  url "https://files.pythonhosted.org/packages/0f/8e/508316c001e0bb13989d38c12ecf570afb165d62bd781df33fea0baeb373/acryl_datahub-1.9.0.6.tar.gz"
-  sha256 "004e073859cd4176055e71a22b73217ab25b01ddc6896495a271d3275b3e1b59"
+  url "https://files.pythonhosted.org/packages/99/a0/2453fc9d54a001a424072b9f991f363f6992011307ae9be28dce6f145a88/acryl_datahub-1.9.0.7.tar.gz"
+  sha256 "918c8a4e8bccfe68bd47a90fa69fb095f908f851f2b405425e65e7b2223460f9"
   license "Apache-2.0"
   head "https://github.com/datahub-project/datahub.git", branch: "master"
 
@@ -16,10 +16,11 @@ class Datahub < Formula
   end
 
   bottle do
-    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.6"
-    sha256 cellar: :any, arm64_sequoia: "9f50fbba4b41fad3d19bb3919a4eb9085f908efff1b5a288d774e5d68dbf4115"
-    sha256 cellar: :any, x86_64_linux:  "5c45f3729450387a3ffbe0d2751c7da9d23c1534185d7d0b1f3f6b69a5e21547"
+    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.7"
+    sha256 cellar: :any, arm64_sequoia: "95e0105ea7f322eaef790a8237b002cfc4ba426c3a8650bff7e5e56e864f5858"
+    sha256 cellar: :any, x86_64_linux:  "71dfafc486fddf448276a16785387928f31857d260f9d6874644403175cb087f"
   end
+
 
 
 
