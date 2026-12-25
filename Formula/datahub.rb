@@ -3,8 +3,8 @@ class Datahub < Formula
 
   desc "CLI for DataHub, the open-source context platform for humans and AI agents"
   homepage "https://docs.datahub.com/"
-  url "https://files.pythonhosted.org/packages/99/a0/2453fc9d54a001a424072b9f991f363f6992011307ae9be28dce6f145a88/acryl_datahub-1.9.0.7.tar.gz"
-  sha256 "918c8a4e8bccfe68bd47a90fa69fb095f908f851f2b405425e65e7b2223460f9"
+  url "https://files.pythonhosted.org/packages/3d/56/95e23f041b738dde685a865d95dfd79a78c967d2c9de1f4a4cedeaecac3a/acryl_datahub-1.9.0.8.tar.gz"
+  sha256 "9bb42f7e6fdcbfd8a044f7b70f3f2cea5610db9560426a2a3e6c893c14902e93"
   license "Apache-2.0"
   head "https://github.com/datahub-project/datahub.git", branch: "master"
 
@@ -16,10 +16,11 @@ class Datahub < Formula
   end
 
   bottle do
-    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.7"
-    sha256 cellar: :any, arm64_sequoia: "95e0105ea7f322eaef790a8237b002cfc4ba426c3a8650bff7e5e56e864f5858"
-    sha256 cellar: :any, x86_64_linux:  "71dfafc486fddf448276a16785387928f31857d260f9d6874644403175cb087f"
+    root_url "https://github.com/datahub-project/homebrew-tap/releases/download/datahub-1.9.0.8"
+    sha256 cellar: :any, arm64_sequoia: "6c9736580c77084db95438adce014ea86da2cfaa8f874306d12e0c34a7061991"
+    sha256 cellar: :any, x86_64_linux:  "0d30531d985d4772983b6db0529a96b19ea3d494740b33081f0687e481da76ed"
   end
+
 
 
 
@@ -128,8 +129,8 @@ class Datahub < Formula
   end
 
   resource "cramjam" do
-    url "https://files.pythonhosted.org/packages/29/91/0544408b29578ca43ade3704856a753f5de2a13eff5d966bfcea0ca8ecf0/cramjam-2.15.0.tar.gz"
-    sha256 "75bcb85550199b3cb8bf514aa3cf2bea846da0ffd55a1eec3db5d278d8578098"
+    url "https://files.pythonhosted.org/packages/3e/d1/c7baa6a6887c95588a41c062ed2e98b42de5f8dc406e9c43ccd8f6827b61/cramjam-2.15.1.tar.gz"
+    sha256 "24fb6788d6e4e1c087fe527dfe524eb06d32cd6f61e674183c5dba4f716aeecc"
   end
 
   resource "deprecated" do
